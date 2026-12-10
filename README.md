@@ -55,27 +55,27 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** I learned the fundamentals of Java such as the data types, logical operators, print outputs, variables, and more. This topic helped me grasp the world of coding and understand how a program should be organized or structured for us to get our desired result.
 - **What was hard, and what helped:** (Samal Day Trip Budget (Hard)) What helped was the courseware handouts and class lectures/sessions.
-- **My best program here:** [link to the file](01-Java-Basics/inte_samalday.java)
+- **My best program here:** [link to the file](01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard))
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to properly use control statements like if-else statements, switch statements, and loops. I also understood how this control structures can help in making decisions and doing certain or specific conditions.
 - **What was hard, and what helped:** (Condo Unit Numbers) What helped was the courseware handouts and class lectures/sessions.
-- **My best program here:** [link to the file](02-Control-Structures/inte_condo.java)
+- **My best program here:** [link to the file](02-Control-Structures/Condo%20Unit%20Numbers)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** Method and Arrays helped me gain more knowledge about making my programs more concise, straight to the point, and organized to avoid repititions and messy line of codes. Moreover, it allowed me to have multiple values or argument stored or place in one variable.
 - **What was hard, and what helped:** (Grade Classificiation) What helped was the courseware handouts and class lectures/sessions.
-- **My best program here:** [link to the file](03-Methods-and-Arrays/gradeclassification_inte.java)
+- **My best program here:** [link to the file](03-Methods-and-Arrays/Grade%20Classificiation)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** In this topic, I learned the fundamentals of object-oriented programming. I learned about constructors and encapsulation which really helped me define and know how objects are created.
 - **What was hard, and what helped:** (School Coop Item) What helped was the courseware handouts and class lectures/sessions.
-- **My best program here:** [link to the file](04-Classes-and-Objects/)
+- **My best program here:** [link to the file](04-Classes-and-Objects/School%20Coop%20Item)
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned about the use of super, extends, and override which made it easier to make programs. This topic is useful because it allows to get information or properties from another class.
 - **What was hard, and what helped:** (School Coop Item (Inheritance)) What helped was the courseware handouts and class lectures/sessions.
-- **My best program here:** [link to the file](05-Inheritance/)
+- **My best program here:** [link to the file](05-Inheritance/School%20Coop%20Item%20(Inheritance))
 
 ---
 
